@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+</body>
+</head>
+<body>
+    <div class="container bg-white">
+        <nav class="navbar navbar-expand-sm bg-white">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#"><b>VietTrend Shop</b></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="Home.html">Trang chủ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html">Cửa hàng</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">Về chúng tôi</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="help.html">Hỗ trợ</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        
+    </div>
+    <div class="container bg-light">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb border p-2 rounded-3">
+                <li class="breadcrumb-item"><a href="Home.html">Trang chủ</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Hỗ Trợ</li>
+            </ol>
+        </nav>
+        <div class="row px-4">
+            <div class="col-md-6 col-lg-6 col-xl-6 col-sm-12 border border-2 rounded-4 p-4 mx-4 bg-white">
+                <div class="accordion mb-3" id="accordionExample">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            1)Giao hàng mất bao lâu?
+                        </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quis culpa esse optio fugit? Quod nostrum veniam laudantium ducimus suscipit dicta maxime quam, sapiente et. Ad fuga temporibus asperiores at dignissimos!
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            2)Đổi size/mẫu thế nào?
+                        </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio commodi repellendus dolores, dolor non, ipsa corporis repudiandae dicta libero culpa animi facere excepturi voluptatum earum! Omnis vel nostrum quasi excepturi!
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            3)Có COD không?
+                        </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium explicabo, fugit consectetur provident cupiditate a dolorum repellat modi cum. Quis laboriosam ex eligendi deserunt totam nam veniam. Sed, quia vel!
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <a href="help.html" class="text-decoration-none ms-3 pt-3">Xem chính sách đổi trả chi tiết</a>
+            </div>
+            <div class="col-md-5 col-lg-5 col-xl-5 col-sm-12 border border-2 rounded-4 bg-white">
+                <form action="/action_page.php">
+                    <div class="mb-3 mt-3">
+                        <label for="name" class="form-label">Họ và tên</label>
+                        <input type="name" class="form-control" id="name" placeholder="Ví dụ: Nguyễn Văn A" name="name">
+                    </div>
+                    <div class="mb-3">
+                        <label for="Email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" placeholder="name@example.com" name="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="comment">Nội dung</label>
+                        <textarea class="form-control mt-4" rows="5" placeholder="Bạn cần hỗ trợ gì?(Đổi size, giao hàng, thanh toán,...)" id="comment"></textarea>
+                    </div>
+                    <div class="form-check mb-3">
+                        <label class="form-check-label">
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Gửi yêu cầu</button>
+                    <hr class="my-4">
+                    <div class="border border-2 rounded-3 p-3 mb-4">
+                        <b>Hotline / Zalo</b><br>
+                        0900 000 000 - 08:00 - 20:00
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="container bg-white border-1">
+        <div class="border-1 border-black d-flex justify-content-between p-2 my-4">
+            <div>
+                <h5>VietTrend Shop</h5>
+                <span>Thời trang & phụ kiện - Giao nhanh - Đổi trả 7 ngày.</span>
+            </div>
+            <div class="d-flex align-items-center">
+                <a href="help.html" class="mx-2 text-decoration-none">Chính sách</a>
+                <a href="about.html" class="mx-2 text-decoration-none">Câu chuyện</a>
+                <a href="shop.html" class="mx-2 text-decoration-none">Sản phẩm</a>
+            </div>
+        </div>
+        <hr>
+        <div class="my-3 d-flex justify-content-between">
+            <span>© 2026 VietTrend Shop.</span>
+            <span>Hotline: 0900 000 000</span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</html>
